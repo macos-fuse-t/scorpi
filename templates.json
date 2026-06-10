@@ -143,7 +143,7 @@
           "recommended": true,
           "source": {
             "kind": "image",
-            "ref": "rocky/10-arm64/10.1-20251116.0"
+            "ref": "rocky/10-arm64/10.2-20260525.0"
           }
         },
         {
@@ -152,7 +152,7 @@
           "description": "Rocky Linux 9 managed cloud image.",
           "source": {
             "kind": "image",
-            "ref": "rocky/9-arm64/9.7-20251123.2"
+            "ref": "rocky/9-arm64/9.8-20260525.0"
           }
         }
       ]
@@ -305,31 +305,31 @@
       }
     },
     {
-      "id": "rocky/10-arm64/10.1-20251116.0",
+      "id": "rocky/10-arm64/10.2-20260525.0",
       "description": "Rocky Linux 10 Cloud",
       "type": "linux",
       "os": "rocky",
-      "version": "10.1",
+      "version": "10.2",
       "arch": "arm64",
       "image": {
-        "url": "https://download.rockylinux.org/pub/rocky/10/images/aarch64/Rocky-10-GenericCloud-Base-10.1-20251116.0.aarch64.qcow2",
+        "url": "https://download.rockylinux.org/pub/rocky/10/images/aarch64/Rocky-10-GenericCloud-Base-10.2-20260525.0.aarch64.qcow2",
         "format": "qcow2",
-        "sha256": "abc0023cf8fb415532138fa735a79bc254ba0d13f4d79b032a09431d438ee36d",
-        "size_bytes": 507248640
+        "sha256": "457c8375e19496f43a25c4a6169fa11237536c53cef6f85a20ea3c5a751aa0f5",
+        "size_bytes": 469368832
       }
     },
     {
-      "id": "rocky/9-arm64/9.7-20251123.2",
+      "id": "rocky/9-arm64/9.8-20260525.0",
       "description": "Rocky Linux 9 Cloud",
       "type": "linux",
       "os": "rocky",
-      "version": "9.7",
+      "version": "9.8",
       "arch": "arm64",
       "image": {
-        "url": "https://download.rockylinux.org/pub/rocky/9/images/aarch64/Rocky-9-GenericCloud-Base-9.7-20251123.2.aarch64.qcow2",
+        "url": "https://download.rockylinux.org/pub/rocky/9/images/aarch64/Rocky-9-GenericCloud-Base-9.8-20260525.0.aarch64.qcow2",
         "format": "qcow2",
-        "sha256": "fc67069636d7c8afa5b71d1497f8c6628d026a0781d7ac743ec5f25995c72ee1",
-        "size_bytes": 529268736
+        "sha256": "24692a444f1f0b8bb95375c38c8b43f8099a115347623691be2c330b40c8a1fe",
+        "size_bytes": 519831552
       }
     },
     {
