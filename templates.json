@@ -24,7 +24,7 @@
           "recommended": true,
           "source": {
             "kind": "image",
-            "ref": "almalinux/10-arm64/10.2-20260526.0"
+            "ref": "almalinux/10-arm64/10.3-20261207.0"
           }
         },
         {
@@ -33,7 +33,7 @@
           "description": "AlmaLinux 9 managed cloud image.",
           "source": {
             "kind": "image",
-            "ref": "almalinux/9-arm64/9.8-20260526"
+            "ref": "almalinux/9-arm64/9.9-20261130"
           }
         }
       ]
@@ -143,7 +143,7 @@
           "recommended": true,
           "source": {
             "kind": "image",
-            "ref": "rocky/10-arm64/10.2-20260525.0"
+            "ref": "rocky/10-arm64/10.3-20261112.0"
           }
         },
         {
@@ -152,7 +152,7 @@
           "description": "Rocky Linux 9 managed cloud image.",
           "source": {
             "kind": "image",
-            "ref": "rocky/9-arm64/9.8-20260525.0"
+            "ref": "rocky/9-arm64/9.9-20261112.0"
           }
         }
       ]
@@ -180,7 +180,7 @@
           "recommended": true,
           "source": {
             "kind": "image",
-            "ref": "ubuntu/24.04-arm64/20260323"
+            "ref": "ubuntu/24.04-arm64/20261213"
           }
         },
         {
@@ -189,7 +189,7 @@
           "description": "Ubuntu 22.04 LTS (Jammy) managed cloud image.",
           "source": {
             "kind": "image",
-            "ref": "ubuntu/22.04-arm64/20260320"
+            "ref": "ubuntu/22.04-arm64/20261213"
           }
         },
         {
@@ -235,31 +235,31 @@
   ],
   "images": [
     {
-      "id": "almalinux/10-arm64/10.2-20260526.0",
+      "id": "almalinux/10-arm64/10.3-20261207.0",
       "description": "AlmaLinux 10 Cloud",
       "type": "linux",
       "os": "almalinux",
-      "version": "10.2",
+      "version": "10.3",
       "arch": "arm64",
       "image": {
-        "url": "https://repo.almalinux.org/almalinux/10/cloud/aarch64/images/AlmaLinux-10-GenericCloud-10.2-20260526.0.aarch64.qcow2",
+        "url": "https://repo.almalinux.org/almalinux/10/cloud/aarch64/images/AlmaLinux-10-GenericCloud-10.3-20261207.0.aarch64.qcow2",
         "format": "qcow2",
-        "sha256": "336c6861fe0ba9115af00f557ed1b09385a3525612dd0cb9cce7e0486f8e74a4",
-        "size_bytes": 467992576
+        "sha256": "9c852bb1b5cedd205e267f160fb2ecfedcd179b68df78dfda69b1d291b5c8135",
+        "size_bytes": 464650240
       }
     },
     {
-      "id": "almalinux/9-arm64/9.8-20260526",
+      "id": "almalinux/9-arm64/9.9-20261130",
       "description": "AlmaLinux 9 Cloud",
       "type": "linux",
       "os": "almalinux",
-      "version": "9.8",
+      "version": "9.9",
       "arch": "arm64",
       "image": {
-        "url": "https://repo.almalinux.org/almalinux/9/cloud/aarch64/images/AlmaLinux-9-GenericCloud-9.8-20260526.aarch64.qcow2",
+        "url": "https://repo.almalinux.org/almalinux/9/cloud/aarch64/images/AlmaLinux-9-GenericCloud-9.9-20261130.aarch64.qcow2",
         "format": "qcow2",
-        "sha256": "b5d883c5f84c68a9828fbd3aac863f9a723b43f8965a32ff7a1c198301f42a29",
-        "size_bytes": 461832192
+        "sha256": "8ca1c56cf119a8ace6e3cd2cbde42b9e71de6c60a2dd973ccce522137c00a0a2",
+        "size_bytes": 468844544
       }
     },
     {
@@ -305,31 +305,31 @@
       }
     },
     {
-      "id": "rocky/10-arm64/10.2-20260525.0",
+      "id": "rocky/10-arm64/10.3-20261112.0",
       "description": "Rocky Linux 10 Cloud",
       "type": "linux",
       "os": "rocky",
-      "version": "10.2",
+      "version": "10.3",
       "arch": "arm64",
       "image": {
-        "url": "https://download.rockylinux.org/pub/rocky/10/images/aarch64/Rocky-10-GenericCloud-Base-10.2-20260525.0.aarch64.qcow2",
+        "url": "https://download.rockylinux.org/pub/rocky/10/images/aarch64/Rocky-10-GenericCloud-Base-10.3-20261112.0.aarch64.qcow2",
         "format": "qcow2",
-        "sha256": "457c8375e19496f43a25c4a6169fa11237536c53cef6f85a20ea3c5a751aa0f5",
-        "size_bytes": 469368832
+        "sha256": "a690512d4f0a9bb8dc0d17f2727ec561aa28d16055bf0cd33bd7ac80529d545c",
+        "size_bytes": 491257856
       }
     },
     {
-      "id": "rocky/9-arm64/9.8-20260525.0",
+      "id": "rocky/9-arm64/9.9-20261112.0",
       "description": "Rocky Linux 9 Cloud",
       "type": "linux",
       "os": "rocky",
-      "version": "9.8",
+      "version": "9.9",
       "arch": "arm64",
       "image": {
-        "url": "https://download.rockylinux.org/pub/rocky/9/images/aarch64/Rocky-9-GenericCloud-Base-9.8-20260525.0.aarch64.qcow2",
+        "url": "https://download.rockylinux.org/pub/rocky/9/images/aarch64/Rocky-9-GenericCloud-Base-9.9-20261112.0.aarch64.qcow2",
         "format": "qcow2",
-        "sha256": "24692a444f1f0b8bb95375c38c8b43f8099a115347623691be2c330b40c8a1fe",
-        "size_bytes": 519831552
+        "sha256": "5fe11a8bb45c1e7e8b51f4dd9bb21c7b79aef29dffcfa61b52b9a82ac1cd1c38",
+        "size_bytes": 528547840
       }
     },
     {
@@ -347,31 +347,31 @@
       }
     },
     {
-      "id": "ubuntu/22.04-arm64/20260320",
+      "id": "ubuntu/22.04-arm64/20261213",
       "description": "Ubuntu 22.04 LTS (Jammy)",
       "type": "linux",
       "os": "ubuntu",
       "version": "22.04",
       "arch": "arm64",
       "image": {
-        "url": "https://cloud-images.ubuntu.com/jammy/20260320/jammy-server-cloudimg-arm64.img",
+        "url": "https://cloud-images.ubuntu.com/releases/jammy/release-20261213/ubuntu-22.04-server-cloudimg-arm64.img",
         "format": "qcow2",
-        "sha256": "cdd6b1386583adaa60be0023682b6e6f855e51648e5cc740b0e99a49ff80b24d",
-        "size_bytes": 664209408
+        "sha256": "da58081ede3524e4807735659f93c34e5ca15a329a382f720bbc4ea0b7d3b0fb",
+        "size_bytes": 676557312
       }
     },
     {
-      "id": "ubuntu/24.04-arm64/20260323",
+      "id": "ubuntu/24.04-arm64/20261213",
       "description": "Ubuntu 24.04 LTS (Noble)",
       "type": "linux",
       "os": "ubuntu",
       "version": "24.04",
       "arch": "arm64",
       "image": {
-        "url": "https://cloud-images.ubuntu.com/noble/20260323/noble-server-cloudimg-arm64.img",
+        "url": "https://cloud-images.ubuntu.com/releases/noble/release-20261213/ubuntu-24.04-server-cloudimg-arm64.img",
         "format": "qcow2",
-        "sha256": "c7eff9b3ee6e7b212882e680a9e06cac939107fbf5298384340a0ad1c667a38a",
-        "size_bytes": 626050048
+        "sha256": "ea34206e23c020547e9545654f3ac9369bfd6e02b5d29e0686b143a14cbe73a7",
+        "size_bytes": 604539392
       }
     }
   ]
